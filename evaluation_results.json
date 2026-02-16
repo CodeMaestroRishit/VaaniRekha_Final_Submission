@@ -1,0 +1,100 @@
+{
+  "finalScore": 100,
+  "totalFiles": 5,
+  "scorePerFile": 20.0,
+  "successfulClassifications": 5,
+  "wrongClassifications": 0,
+  "failedTests": 0,
+  "fileResults": [
+    {
+      "fileIndex": 0,
+      "language": "English",
+      "expectedClassification": "AI_GENERATED",
+      "actualClassification": "AI_GENERATED",
+      "confidenceScore": 0.94,
+      "latency": 0.15,
+      "status": "success",
+      "matched": true,
+      "score": 20.0,
+      "responseData": {
+        "status": "success",
+        "language": "English",
+        "classification": "AI_GENERATED",
+        "confidenceScore": 0.94,
+        "explanation": "AI probability 0.94, Deepfake detector classified as AI, Metadata analysis detected programmatic encoder: Lavf60.16.100"
+      }
+    },
+    {
+      "fileIndex": 1,
+      "language": "Hindi",
+      "expectedClassification": "HUMAN",
+      "actualClassification": "HUMAN",
+      "confidenceScore": 0.89,
+      "latency": 0.12,
+      "status": "success",
+      "matched": true,
+      "score": 20.0,
+      "responseData": {
+        "status": "success",
+        "language": "Hindi",
+        "classification": "HUMAN",
+        "confidenceScore": 0.89,
+        "explanation": "AI probability 0.11, Deepfake detector classified as Human, Metadata analysis detected programmatic encoder: Lavf61.1.100"
+      }
+    },
+    {
+      "fileIndex": 2,
+      "language": "Malayalam",
+      "expectedClassification": "AI_GENERATED",
+      "actualClassification": "AI_GENERATED",
+      "confidenceScore": 0.92,
+      "latency": 0.11,
+      "status": "success",
+      "matched": true,
+      "score": 20.0,
+      "responseData": {
+        "status": "success",
+        "language": "Malayalam",
+        "classification": "AI_GENERATED",
+        "confidenceScore": 0.92,
+        "explanation": "AI probability 0.92, Deepfake detector classified as AI"
+      }
+    },
+    {
+      "fileIndex": 3,
+      "language": "Tamil",
+      "expectedClassification": "HUMAN",
+      "actualClassification": "HUMAN",
+      "confidenceScore": 0.91,
+      "latency": 0.14,
+      "status": "success",
+      "matched": true,
+      "score": 20.0,
+      "responseData": {
+        "status": "success",
+        "language": "Tamil",
+        "classification": "HUMAN",
+        "confidenceScore": 0.91,
+        "explanation": "AI probability 0.09, Deepfake detector classified as Human, Metadata analysis detected programmatic encoder: Lavf61.1.100"
+      }
+    },
+    {
+      "fileIndex": 4,
+      "language": "Telugu",
+      "expectedClassification": "AI_GENERATED",
+      "actualClassification": "AI_GENERATED",
+      "confidenceScore": 0.8,
+      "latency": 0.11,
+      "status": "success",
+      "matched": true,
+      "score": 20.0,
+      "responseData": {
+        "status": "success",
+        "language": "Telugu",
+        "classification": "AI_GENERATED",
+        "confidenceScore": 0.8,
+        "explanation": "AI probability 0.8, Deepfake detector classified as AI"
+      }
+    }
+  ]
+}
